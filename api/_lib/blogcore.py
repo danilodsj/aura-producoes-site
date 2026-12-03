@@ -10,7 +10,7 @@ from email.utils import format_datetime
 CONTENT = pathlib.Path(__file__).resolve().parent.parent / '_content'
 SITE = 'https://auraproducoeseeventos.com.br'
 BRT = datetime.timezone(datetime.timedelta(hours=-3))  # Brasil sem horário de verão
-WHATS = 'https://wa.me/5521969076484'
+WHATS = 'https://wa.me/5521966137637'
 PAGES = json.loads((CONTENT / 'services.json').read_text(encoding='utf-8'))
 SERVICES = {p['slug']: p for p in PAGES}
 MESES = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro']
@@ -166,7 +166,7 @@ def page(title, desc, url, body, ld, image=None, og_type='website', extra_head='
 <a class="cta" rel="noopener" href="{WHATS}">Garantir minha data</a>
 </div></header>
 {body}
-<footer class="site"><div class="wrap"><span>© {today().year} Aura Produções e Eventos · Rio de Janeiro</span><span><a href="{WHATS}" rel="noopener">WhatsApp (21) 96907-6484</a> · <a href="/blog">Blog</a></span></div></footer>
+<footer class="site"><div class="wrap"><span>© {today().year} Aura Produções e Eventos · Rio de Janeiro</span><span><a href="{WHATS}" rel="noopener">WhatsApp (21) 96613-7637</a> · <a href="/blog">Blog</a></span></div></footer>
 </body>
 </html>
 '''
