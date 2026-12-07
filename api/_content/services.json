@@ -2,61 +2,209 @@
   {
     "id": "moveis",
     "slug": "mobilia-para-eventos",
+    "short": "Mobília",
+    "n": "N° 01",
+    "tag": "LOCAÇÃO",
     "name": "Mobília para eventos",
     "img": "mobilia",
-    "title": "Mobília para Eventos no RJ | Cadeiras, Mesas e Lounges | Aura",
+    "title": "Mobília para Eventos no RJ | Cadeiras e Lounges | Aura",
     "desc": "Aluguel de mobília para eventos no Rio de Janeiro: cadeiras Tiffany, Dior e Eiffel, mesas, bistrôs e lounges. Entrega, montagem e retirada inclusas.",
     "h1": "Mobília para eventos no Rio de Janeiro",
-    "body": "Cadeiras, mesas, lounges e bistrôs para casamentos, aniversários, 15 anos e eventos corporativos. Trabalhamos com modelos Tiffany, Tiffany Cristal, Dior, Eiffel e Jacobsen, do clássico ao moderno. Entrega, montagem e retirada por nossa conta, e você pode juntar a mobília com as outras experiências da Aura no mesmo pacote."
+    "lead": "O cenário certo para cada momento.",
+    "body": "Cadeiras, mesas, lounges e bistrôs para casamentos, aniversários, 15 anos e eventos corporativos. Trabalhamos com modelos Tiffany, Tiffany Cristal, Dior, Eiffel e Jacobsen, do clássico ao moderno. Entrega, montagem e retirada por nossa conta, e você pode juntar a mobília com as outras experiências da Aura no mesmo pacote.",
+    "points": [
+      { "t": "ENTREGA E MONTAGEM", "d": "A gente leva, monta e retira no fim do evento." },
+      { "t": "PARA CADA ESTILO", "d": "Do clássico ao moderno: Tiffany, Dior, Eiffel e mais." },
+      { "t": "COMBO COM EXPERIÊNCIAS", "d": "Junte os móveis aos outros serviços no mesmo pacote." }
+    ],
+    "items": [
+      { "cat": "CADEIRA", "name": "Tiffany" },
+      { "cat": "CADEIRA", "name": "Tiffany Cristal" },
+      { "cat": "CADEIRA", "name": "Dior" },
+      { "cat": "CADEIRA", "name": "Eiffel" },
+      { "cat": "CADEIRA", "name": "Jacobsen" },
+      { "cat": "MESA", "name": "Mesa redonda" },
+      { "cat": "BISTRÔ", "name": "Mesa bistrô" },
+      { "cat": "LOUNGE", "name": "Sofá lounge" }
+    ],
+    "faq": [
+      {
+        "q": "A locação de mobília inclui entrega, montagem e retirada no RJ?",
+        "a": "Sim. Nossa equipe cuida da entrega, montagem no local do evento e retirada ao final da festa em todo o Rio de Janeiro."
+      },
+      {
+        "q": "Quais modelos de cadeiras e móveis estão disponíveis para aluguel?",
+        "a": "Trabalhamos com cadeiras Tiffany, Tiffany Cristal, Dior, Eiffel e Jacobsen, além de mesas redondas, mesas bistrô e sofás lounge para casamentos, 15 anos, aniversários e eventos corporativos."
+      },
+      {
+        "q": "Posso combinar a mobília com outras experiências da Aura no mesmo pacote?",
+        "a": "Sim. Você pode montar um pacote único juntando a mobília com Plataforma 360, Pequeno Tequileiro, Story Maker, Podcast do Evento e Chopeira Móvel."
+      }
+    ]
   },
   {
     "id": "p360",
     "slug": "plataforma-360",
+    "short": "360°",
+    "n": "N° 02",
+    "tag": "AO VIVO",
     "name": "Plataforma 360",
     "img": "plataforma-360",
     "title": "Plataforma 360 para Festas e Casamentos no RJ | Aura",
     "desc": "Aluguel de plataforma 360° para casamentos, 15 anos e eventos no Rio de Janeiro. Vídeo em câmera lenta enviado na hora para o celular do convidado.",
     "h1": "Plataforma 360 para festas no Rio de Janeiro",
-    "body": "Seus convidados sobem na plataforma e saem com um vídeo 360° em câmera lenta, com iluminação de palco e ring light, pronto para postar nos stories. O vídeo é enviado na hora para o celular do convidado e pode levar moldura e trilha com a identidade do seu evento."
+    "lead": "O momento mais disputado da festa.",
+    "body": "Seus convidados sobem na plataforma e saem com um vídeo 360° em câmera lenta, com iluminação de palco e ring light, pronto para postar nos stories. O vídeo é enviado na hora para o celular do convidado e pode levar moldura e trilha com a identidade do seu evento.",
+    "points": [
+      { "t": "VÍDEO NA HORA", "d": "Envio imediato para o celular do convidado, pronto para os stories." },
+      { "t": "SLOW MOTION", "d": "Câmera lenta com iluminação de palco e ring light." },
+      { "t": "PERSONALIZADO", "d": "Moldura e trilha com a identidade do seu evento." }
+    ],
+    "faq": [
+      {
+        "q": "Como os convidados recebem o vídeo da Plataforma 360?",
+        "a": "O vídeo em câmera lenta é processado na hora e enviado imediatamente para o celular do convidado, já pronto para postar nos stories e redes sociais."
+      },
+      {
+        "q": "É possível personalizar o vídeo com a identidade da festa?",
+        "a": "Sim. O vídeo pode levar moldura personalizada com o nome dos noivos, aniversariante ou marca, além de trilha sonora escolhida para o evento."
+      },
+      {
+        "q": "A Plataforma 360 já vai com iluminação e operador?",
+        "a": "Sim. Levamos a plataforma completa com iluminação de palco, ring light e operação durante o período contratado para atender os convidados no Rio de Janeiro."
+      }
+    ]
   },
   {
     "id": "teq",
     "slug": "pequeno-tequileiro",
+    "short": "Tequileiro",
+    "n": "N° 03",
+    "tag": "SALUD!",
     "name": "Pequeno Tequileiro",
     "img": "tequileiro",
-    "title": "Tequileiro para Festas e Casamentos no RJ | Pequeno Tequileiro | Aura",
+    "title": "Pequeno Tequileiro para Festas e Casamentos RJ | Aura",
     "desc": "Contrate o Pequeno Tequileiro para sua festa no Rio de Janeiro: personagem caracterizado servindo tequila direto aos convidados, com animação e interação.",
     "h1": "Pequeno Tequileiro: tequila servida na pista",
-    "body": "Uma experiência de tequila servida direto aos convidados, com atitude e muita animação. O personagem caracterizado circula entre os convidados, serve a dose onde a festa estiver acontecendo e cria momentos que viram foto, vídeo e história para contar."
+    "lead": "Quando ele chega, a festa sobe de nível.",
+    "body": "Uma experiência de tequila servida direto aos convidados, com atitude e muita animação. O personagem caracterizado circula entre os convidados, serve a dose onde a festa estiver acontecendo e cria momentos que viram foto, vídeo e história para contar.",
+    "points": [
+      { "t": "ENTRADA DE IMPACTO", "d": "Personagem caracterizado que circula entre os convidados." },
+      { "t": "DOSE NA HORA", "d": "Tequila servida onde a festa estiver acontecendo." },
+      { "t": "ANIMAÇÃO", "d": "Interação que vira foto, vídeo e história para contar." }
+    ],
+    "faq": [
+      {
+        "q": "Como funciona a atração Pequeno Tequileiro na festa?",
+        "a": "O personagem caracterizado faz uma entrada de impacto e circula pela pista e mesas servindo doses de tequila diretamente aos convidados, com interação, fotos e vídeos."
+      },
+      {
+        "q": "Para quais tipos de eventos o Pequeno Tequileiro é indicado?",
+        "a": "É ideal para casamentos, festas de aniversário, formaturas e confraternizações no Rio de Janeiro que querem elevar a energia da pista de dança."
+      },
+      {
+        "q": "Como reservar a data do Pequeno Tequileiro no RJ?",
+        "a": "Basta chamar no WhatsApp (21) 96613-7637 informando a data, local e tipo do evento para verificar disponibilidade e receber o orçamento."
+      }
+    ]
   },
   {
     "id": "story",
     "slug": "story-maker",
+    "short": "Story Maker",
+    "n": "N° 04",
+    "tag": "AO VIVO",
     "name": "Story Maker",
     "img": "story-maker",
     "title": "Story Maker para Casamentos e Eventos no RJ | Aura",
     "desc": "Story maker no Rio de Janeiro: um profissional produzindo stories e conteúdo para o Instagram dos noivos, do aniversariante ou da sua marca, em tempo real.",
     "h1": "Story Maker para casamentos e eventos",
-    "body": "Você vive a festa e a gente conta a história. Um profissional dedicado produz stories e conteúdo para o Instagram dos noivos, do aniversariante ou da sua marca em tempo real, registrando os bastidores e os momentos mais importantes do evento."
+    "lead": "Você vive a festa. A gente conta a história.",
+    "body": "Você vive a festa e a gente conta a história. Um profissional dedicado produz stories e conteúdo para o Instagram dos noivos, do aniversariante ou da sua marca em tempo real, registrando os bastidores e os momentos mais importantes do evento.",
+    "points": [
+      { "t": "EM TEMPO REAL", "d": "Stories publicados durante o evento, enquanto a emoção acontece." },
+      { "t": "EQUIPAMENTO PRÓPRIO", "d": "Smartphone com estabilizador para imagens fluidas." },
+      { "t": "MATERIAL BRUTO", "d": "Você recebe os arquivos registrados para usar depois do evento." }
+    ],
+    "faq": [
+      {
+        "q": "O que faz um Story Maker durante um casamento ou evento?",
+        "a": "Um profissional dedicado registra bastidores, detalhes e momentos marcantes com smartphone e estabilizador, produzindo e publicando stories em tempo real para você aproveitar a festa sem se preocupar com o celular."
+      },
+      {
+        "q": "Eu recebo os vídeos e fotos gravados pelo Story Maker depois?",
+        "a": "Sim. Além da cobertura em tempo real para o Instagram, você recebe o material registrado para rever e publicar quando quiser."
+      },
+      {
+        "q": "O Story Maker substitui o fotógrafo ou cinegrafista tradicional?",
+        "a": "Não, ele complementa a equipe de foto e vídeo entregando conteúdo vertical rápido, espontâneo e pronto para redes sociais durante o próprio evento."
+      }
+    ]
   },
   {
     "id": "pod",
     "slug": "podcast-para-eventos",
+    "short": "Podcast",
+    "n": "N° 05",
+    "tag": "● REC",
     "name": "Podcast do evento",
     "img": "podcast",
-    "title": "Podcast para Casamentos e Eventos no RJ | Estúdio no Evento | Aura",
-    "desc": "Estúdio de podcast dentro do seu evento no Rio de Janeiro: grave um episódio exclusivo com anfitrião e convidados, com histórias e homenagens. Edição inclusa.",
+    "title": "Podcast para Casamentos e Eventos no RJ | Estúdio | Aura",
+    "desc": "Estúdio de podcast no seu evento no RJ: grave um episódio exclusivo com anfitrião e convidados, com edição inclusa. Garanta sua data!",
     "h1": "Podcast do evento: um estúdio dentro da sua festa",
-    "body": "Montamos um estúdio de podcast dentro do evento, com microfones, câmeras e cenário, para gravar um episódio exclusivo com o anfitrião e os convidados: histórias, homenagens e risadas. O episódio editado é entregue depois do evento."
+    "lead": "A sua história contada por quem mais importa.",
+    "body": "Montamos um estúdio de podcast dentro do evento, com microfones, câmeras e cenário, para gravar um episódio exclusivo com o anfitrião e os convidados: histórias, homenagens e risadas. O episódio editado é entregue depois do evento.",
+    "points": [
+      { "t": "ESTÚDIO NO EVENTO", "d": "Microfones, câmeras e cenário montados no local." },
+      { "t": "EPISÓDIO EXCLUSIVO", "d": "Homenagens e histórias gravadas com quem você ama." },
+      { "t": "EDIÇÃO INCLUSA", "d": "Episódio editado entregue após o evento." }
+    ],
+    "faq": [
+      {
+        "q": "Como funciona o estúdio de podcast dentro da festa?",
+        "a": "Montamos um cenário completo no local do evento com microfones, câmeras e captação de áudio para gravar conversas, histórias e homenagens com o anfitrião e convidados."
+      },
+      {
+        "q": "O episódio do podcast já vem editado?",
+        "a": "Sim. Após o evento, fazemos a edição do material gravado e entregamos o episódio pronto para guardar e compartilhar."
+      },
+      {
+        "q": "Para quais eventos o Podcast do Evento é recomendado?",
+        "a": "Funciona muito bem em casamentos, festas de 15 anos, aniversários marcantes e eventos corporativos no Rio de Janeiro."
+      }
+    ]
   },
   {
     "id": "chopp",
     "slug": "chopeira-movel",
+    "short": "Chopeira",
+    "n": "N° 06",
+    "tag": "GELADO!",
     "name": "Chopeira móvel",
     "img": "chopeira",
     "title": "Chopeira Móvel para Festas no RJ | Chopp na Mochila | Aura",
     "desc": "Chopeira móvel para festas e eventos no Rio de Janeiro: promoter com mochila de chopp servindo os convidados na pista, sempre gelado e sem fila.",
     "h1": "Chopeira móvel: o chopp vai até o convidado",
-    "body": "Um promoter com mochila de chopp circula pela festa servindo os convidados onde eles estiverem: sem fila e sem sair da pista. A mochila térmica tira o chopp na hora, sempre gelado, e copos e mochila podem ser personalizados."
+    "lead": "O chopp vai até o convidado.",
+    "body": "Um promoter com mochila de chopp circula pela festa servindo os convidados onde eles estiverem: sem fila e sem sair da pista. A mochila térmica tira o chopp na hora, sempre gelado, e copos e mochila podem ser personalizados.",
+    "points": [
+      { "t": "SEM FILA", "d": "O promoter leva o chopp até cada convidado." },
+      { "t": "SEMPRE GELADO", "d": "Mochila térmica com extração na hora." },
+      { "t": "SUA MARCA", "d": "Copos e mochila podem ser personalizados para o evento." }
+    ],
+    "faq": [
+      {
+        "q": "Como funciona a Chopeira Móvel (chopp na mochila) em festas?",
+        "a": "Um promoter circula pelo salão e pista de dança com uma mochila térmica que tira o chopp gelado na hora, servindo os convidados sem fila."
+      },
+      {
+        "q": "É possível personalizar a mochila e os copos da Chopeira Móvel?",
+        "a": "Sim. Tanto os copos quanto a mochila podem ser personalizados com a identidade do seu casamento, aniversário ou evento corporativo."
+      },
+      {
+        "q": "A Chopeira Móvel atende eventos em todo o Rio de Janeiro?",
+        "a": "Sim, atendemos festas, casamentos e eventos corporativos no Rio de Janeiro. Consulte a disponibilidade da sua data pelo WhatsApp (21) 96613-7637."
+      }
+    ]
   }
 ]

@@ -218,7 +218,7 @@ def build_post(p, posts):
 def build_index(posts):
     url = SITE + '/blog'
     title = 'Blog Aura | Ideias para Festas, Casamentos e Eventos no RJ'
-    desc = 'Dicas e ideias para casamentos, 15 anos, aniversários e eventos corporativos: experiências, mobília, plataforma 360, chopp, tequila e conteúdo para redes sociais.'
+    desc = 'Dicas e ideias para casamentos, 15 anos e eventos no RJ: mobília, plataforma 360°, tequileiro, story maker, podcast e chopeira móvel.'
     body = f'''<main class="wrap"><div style="padding:48px 0 0">
 <span class="eyebrow">Blog</span>
 <h1>Ideias para fazer a festa subir de nível</h1>
