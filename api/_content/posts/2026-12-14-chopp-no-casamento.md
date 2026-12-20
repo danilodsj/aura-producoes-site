@@ -4,8 +4,8 @@ description: Vale a pena servir chopp no casamento? Veja vantagens, como combina
 slug: chopp-no-casamento-vale-a-pena
 date: 2026-12-14
 service: chopeira-movel
-image: /img/chopeira.webp
-image_alt: Convidada recebendo chopp de promoter com mochila
+image: /img/blog/chopp-no-casamento-vale-a-pena.webp
+image_alt: Noivo e padrinho sorriem recebendo copos de chopp gelado da chopeira móvel em casamento ao ar livre no fim de tarde.
 tags: chopp, casamento, open bar, chopeira móvel
 ---
 

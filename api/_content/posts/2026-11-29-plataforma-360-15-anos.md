@@ -4,8 +4,8 @@ description: Como usar a plataforma 360 na festa de 15 anos: melhor momento, ide
 slug: plataforma-360-festa-15-anos
 date: 2026-11-29
 service: plataforma-360
-image: /img/plataforma-360.webp
-image_alt: Adolescentes comemorando na plataforma 360 durante festa de 15 anos
+image: /img/blog/plataforma-360-festa-15-anos.webp
+image_alt: Debutante de vestido rosa gira sorrindo com amigas sobre plataforma 360 iluminada em salão de festa de 15 anos à noite.
 tags: plataforma 360, 15 anos, debutante, festa
 ---
 

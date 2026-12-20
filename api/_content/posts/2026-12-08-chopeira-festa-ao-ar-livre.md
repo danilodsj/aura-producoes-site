@@ -4,8 +4,8 @@ description: Como usar a chopeira móvel em festas ao ar livre, churrascos, sít
 slug: chopeira-festa-ao-ar-livre
 date: 2026-12-08
 service: chopeira-movel
-image: /img/chopeira.webp
-image_alt: Promoter com mochila de chopp servindo convidados em quintal decorado com luzes
+image: /img/blog/chopeira-festa-ao-ar-livre.webp
+image_alt: Promoter com mochila de chopp serve bebida gelada à beira da piscina para amigos reunidos em churrasco de sítio ensolarado.
 tags: chopeira móvel, festa ao ar livre, churrasco, sítio
 ---
 

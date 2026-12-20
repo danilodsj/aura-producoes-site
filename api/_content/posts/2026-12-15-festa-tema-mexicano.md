@@ -4,8 +4,8 @@ description: Ideias para festa com tema mexicano: decoração colorida, cardápi
 slug: festa-mexicana-ideias
 date: 2026-12-15
 service: pequeno-tequileiro
-image: /img/tequileiro.webp
-image_alt: Tequileiro de sombrero servindo convidados em festa
+image: /img/blog/festa-mexicana-ideias.webp
+image_alt: Pequeno tequileiro brinda com convidados em festa mexicana decorada com bandeirinhas coloridas, tacos e limões frescos.
 tags: festa mexicana, tequileiro, tema de festa, aniversário
 ---
 

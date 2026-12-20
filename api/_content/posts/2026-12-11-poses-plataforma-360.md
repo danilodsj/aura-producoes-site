@@ -4,8 +4,8 @@ description: Ideias de poses e movimentos para gravar vídeos incríveis na plat
 slug: ideias-de-poses-plataforma-360
 date: 2026-12-11
 service: plataforma-360
-image: /img/plataforma-360.webp
-image_alt: Grupo de amigos fazendo poses na plataforma 360
+image: /img/blog/ideias-de-poses-plataforma-360.webp
+image_alt: Grupo de amigos faz poses divertidas com óculos retrô e bolhas de sabão sobre a plataforma 360 em terraço noturno no Rio.
 tags: plataforma 360, poses, vídeo, festa
 ---
 

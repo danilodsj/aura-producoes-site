@@ -4,8 +4,8 @@ description: Ideias de mobília para festa de 15 anos: cadeiras, lounges, mesa d
 slug: mobilia-festa-15-anos
 date: 2026-12-06
 service: mobilia-para-eventos
-image: /img/mobilia.webp
-image_alt: Lounge com sofás lilás e mesas bistrô em salão de festa
+image: /img/blog/mobilia-festa-15-anos.webp
+image_alt: Salão de festa de 15 anos dividido entre lounge jovem perto da pista iluminada e mesas com cadeiras Tiffany Cristal.
 tags: mobília para eventos, 15 anos, lounge, decoração
 ---
 

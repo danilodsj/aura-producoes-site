@@ -4,8 +4,8 @@ description: Lista com 40 perguntas para gravar no podcast do casamento com pais
 slug: perguntas-para-podcast-de-casamento
 date: 2026-12-04
 service: podcast-para-eventos
-image: /img/podcast.webp
-image_alt: Noivos gravando podcast com fones e microfones na festa
+image: /img/blog/perguntas-para-podcast-de-casamento.webp
+image_alt: Noivos com fones de ouvido gargalham com cartão de perguntas diante dos microfones do podcast durante a festa de casamento.
 tags: podcast, casamento, perguntas, lembrança
 ---
 

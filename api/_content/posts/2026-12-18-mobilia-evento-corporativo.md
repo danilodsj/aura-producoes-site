@@ -4,8 +4,8 @@ description: Como escolher a mobília para eventos corporativos, convenções, c
 slug: mobilia-para-evento-corporativo
 date: 2026-12-18
 service: mobilia-para-eventos
-image: /img/mobilia.webp
-image_alt: Salão com lounges, mesas bistrô e banquetas para evento
+image: /img/blog/mobilia-para-evento-corporativo.webp
+image_alt: Executivos conversam em lounge corporativo moderno com sofás creme, poltronas de madeira e mesas bistrô ao fundo.
 tags: mobília para eventos, evento corporativo, coquetel, locação
 ---
 

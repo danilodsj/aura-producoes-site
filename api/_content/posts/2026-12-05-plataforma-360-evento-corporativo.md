@@ -4,8 +4,8 @@ description: Como usar a plataforma 360 em eventos corporativos, feiras e ativa�
 slug: plataforma-360-evento-corporativo
 date: 2026-12-05
 service: plataforma-360
-image: /img/plataforma-360.webp
-image_alt: Convidados gravando vídeo na plataforma 360 iluminada
+image: /img/blog/plataforma-360-evento-corporativo.webp
+image_alt: Participantes de evento corporativo brindam na plataforma 360 enquanto operador acompanha a gravação em salão moderno.
 tags: plataforma 360, evento corporativo, ativação de marca, marketing
 ---
 

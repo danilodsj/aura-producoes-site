@@ -4,8 +4,8 @@ description: Como usar a chopeira móvel personalizada em eventos corporativos, 
 slug: chopeira-movel-ativacao-de-marca
 date: 2026-12-20
 service: chopeira-movel
-image: /img/chopeira.webp
-image_alt: Promoter com mochila de chopp atendendo convidados em evento
+image: /img/blog/chopeira-movel-ativacao-de-marca.webp
+image_alt: Promoter com mochila de chopp circula em happy hour corporativo ao entardecer servindo bebida gelada para executivos.
 tags: chopeira móvel, ativação de marca, evento corporativo, marketing
 ---
 

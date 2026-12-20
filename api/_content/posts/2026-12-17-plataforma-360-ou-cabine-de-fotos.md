@@ -4,8 +4,8 @@ description: Compare plataforma 360 e cabine de fotos: tipo de lembrança, espa�
 slug: plataforma-360-ou-cabine-de-fotos
 date: 2026-12-17
 service: plataforma-360
-image: /img/plataforma-360.webp
-image_alt: Convidados animados na plataforma 360 com luzes de festa
+image: /img/blog/plataforma-360-ou-cabine-de-fotos.webp
+image_alt: Amigos brindam sob confetes dourados na plataforma 360 em salão elegante com uma cabine de fotos fechada ao fundo.
 tags: plataforma 360, cabine de fotos, atrações para festa, casamento
 ---
 

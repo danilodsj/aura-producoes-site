@@ -4,8 +4,8 @@ description: Entenda a diferença entre story maker e fotógrafo no casamento, c
 slug: story-maker-ou-fotografo-casamento
 date: 2026-12-20
 service: story-maker
-image: /img/story-maker.webp
-image_alt: Story maker gravando bastidores de casamento com smartphone e estabilizador em tempo real no Rio de Janeiro
+image: /img/blog/story-maker-ou-fotografo-casamento.webp
+image_alt: Story maker grava verticalmente no gimbal a dança dos noivos ao pôr do sol enquanto fotógrafo registra a cena lateralmente.
 tags: story maker casamento, story maker ou fotógrafo, cobertura em tempo real, casamento rj, redes sociais casamento
 draft: false
 ---

@@ -4,8 +4,8 @@ description: Descubra quantas horas contratar a plataforma 360 conforme o númer
 slug: quanto-tempo-contratar-plataforma-360
 date: 2026-12-20
 service: plataforma-360
-image: /img/plataforma-360.webp
-image_alt: Convidados gravando vídeo em câmera lenta na plataforma 360 com iluminação em festa no Rio de Janeiro
+image: /img/blog/quanto-tempo-contratar-plataforma-360.webp
+image_alt: Noivos comemoram sobre plataforma 360 iluminada enquanto convidados aguardam a vez ao lado da pista de dança à noite.
 tags: plataforma 360, quantas horas contratar, aluguel plataforma 360, cronograma festa, eventos rj
 draft: false
 ---

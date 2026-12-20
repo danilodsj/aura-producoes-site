@@ -4,8 +4,8 @@ description: Aprenda como calcular mesas bistrô para festa, quando usar com ou 
 slug: aluguel-mesa-bistro-para-festa
 date: 2026-12-20
 service: mobilia-para-eventos
-image: /img/mobilia.webp
-image_alt: Mesas bistrô e mobiliário elegante montados para recepção de eventos no Rio de Janeiro
+image: /img/blog/aluguel-mesa-bistro-para-festa.webp
+image_alt: Convidados conversam e apoiam taças em mesas bistrô altas com banquetas durante coquetel ao pôr do sol em terraço carioca.
 tags: mesa bistrô, aluguel de móveis, mobiliário para eventos, layout de festa, eventos rj
 draft: false
 ---

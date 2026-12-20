@@ -4,8 +4,8 @@ description: Lista com 25 momentos que não podem faltar nos stories do casament
 slug: checklist-stories-do-casamento
 date: 2026-12-13
 service: story-maker
-image: /img/story-maker.webp
-image_alt: Celular gravando os noivos dançando cercados por convidados
+image: /img/blog/checklist-stories-do-casamento.webp
+image_alt: Story maker com celular em gimbal grava o brinde de espumante da noiva e madrinhas durante o making of perto da janela.
 tags: story maker, casamento, checklist, instagram
 ---
 

@@ -4,8 +4,8 @@ description: Dicas para o casamento render nas redes: hashtag, Story Maker, dest
 slug: como-bombar-instagram-do-casamento
 date: 2026-12-19
 service: story-maker
-image: /img/story-maker-2.webp
-image_alt: Celular gravando noivos dançando em casamento ao ar livre
+image: /img/blog/como-bombar-instagram-do-casamento.webp
+image_alt: Story maker com gimbal grava a saída dos noivos sob corredor iluminado de sparklers e convidados sorridentes à noite.
 tags: instagram, casamento, story maker, redes sociais
 ---
 

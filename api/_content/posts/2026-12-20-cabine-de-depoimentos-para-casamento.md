@@ -4,8 +4,8 @@ description: Entenda como funciona a cabine de depoimentos para casamento, por q
 slug: cabine-de-depoimentos-para-casamento
 date: 2026-12-20
 service: podcast-para-eventos
-image: /img/podcast.webp
-image_alt: Estúdio de podcast montado em casamento no Rio de Janeiro com microfones e câmeras para gravar depoimentos dos convidados
+image: /img/blog/cabine-de-depoimentos-para-casamento.webp
+image_alt: Duas madrinhas com fones gravam depoimento em mesa de podcast com microfones e velas diante do salão de casamento ao fundo.
 tags: cabine de depoimentos, depoimentos casamento, podcast para eventos, livro de recados, casamento rj
 draft: false
 ---

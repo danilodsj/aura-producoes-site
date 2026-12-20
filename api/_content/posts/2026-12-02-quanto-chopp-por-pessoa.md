@@ -4,8 +4,8 @@ description: Aprenda a calcular quanto chopp por pessoa comprar para festas, cas
 slug: quanto-chopp-por-pessoa
 date: 2026-12-02
 service: chopeira-movel
-image: /img/chopeira.webp
-image_alt: Promoter servindo chopp para convidada em festa ao ar livre
+image: /img/blog/quanto-chopp-por-pessoa.webp
+image_alt: Amigos brindam com copos cheios de chopp dourado recém-servido pela chopeira móvel em festa noturna sob gambiarras.
 tags: chopp, quanto chopp por pessoa, festa, churrasco
 ---
 

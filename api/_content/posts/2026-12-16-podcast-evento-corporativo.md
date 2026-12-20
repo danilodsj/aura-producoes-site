@@ -4,8 +4,8 @@ description: Como montar um estúdio de podcast em convenções, lançamentos e 
 slug: podcast-em-evento-corporativo
 date: 2026-12-16
 service: podcast-para-eventos
-image: /img/podcast.webp
-image_alt: Duas pessoas gravando podcast com microfones em evento
+image: /img/blog/podcast-em-evento-corporativo.webp
+image_alt: Executivos com fones e microfones profissionais gravam entrevista em estúdio de podcast montado dentro de evento corporativo.
 tags: podcast, evento corporativo, marketing de conteúdo, endomarketing
 ---
 

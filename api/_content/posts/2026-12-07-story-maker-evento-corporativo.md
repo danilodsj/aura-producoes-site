@@ -4,8 +4,8 @@ description: Como um Story Maker ajuda empresas a transformar convenções, lan�
 slug: story-maker-evento-corporativo
 date: 2026-12-07
 service: story-maker
-image: /img/story-maker.webp
-image_alt: Profissional gravando conteúdo com celular em estabilizador durante evento
+image: /img/blog/story-maker-evento-corporativo.webp
+image_alt: Story maker registra em tempo real com celular no gimbal a palestra no palco de um auditório corporativo moderno.
 tags: story maker, evento corporativo, marketing, instagram
 ---
 

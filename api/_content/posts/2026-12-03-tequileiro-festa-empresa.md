@@ -4,8 +4,8 @@ description: Como usar o tequileiro em confraternizações e festas de fim de an
 slug: tequileiro-festa-de-empresa
 date: 2026-12-03
 service: pequeno-tequileiro
-image: /img/tequileiro.webp
-image_alt: Tequileiro caracterizado servindo convidados em confraternização
+image: /img/blog/tequileiro-festa-de-empresa.webp
+image_alt: Colegas de trabalho aplaudem sorrindo o pequeno tequileiro servindo doses durante confraternização corporativa noturna.
 tags: tequileiro, festa de empresa, confraternização, fim de ano
 ---
 

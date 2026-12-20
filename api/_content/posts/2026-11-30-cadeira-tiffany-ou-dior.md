@@ -4,8 +4,8 @@ description: Compare as cadeiras Tiffany, Tiffany Cristal e Dior: estilo, confor
 slug: cadeira-tiffany-ou-dior
 date: 2026-11-30
 service: mobilia-para-eventos
-image: /img/mobilia.webp
-image_alt: Mesas e cadeiras montadas em salão de festas
+image: /img/blog/cadeira-tiffany-ou-dior.webp
+image_alt: Mesa redonda de casamento em salão iluminado exibindo cadeiras Tiffany brancas à esquerda e Dior transparentes à direita.
 tags: cadeira tiffany, cadeira dior, mobília para eventos, casamento
 ---
 

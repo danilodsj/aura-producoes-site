@@ -4,8 +4,8 @@ description: Ideias de lounge para casamento ao ar livre, em jardim, praia ou s�
 slug: lounge-para-casamento-ao-ar-livre
 date: 2026-12-12
 service: mobilia-para-eventos
-image: /img/mobilia.webp
-image_alt: Lounge com sofás, almofadas e mesas bistrô em evento
+image: /img/blog/lounge-para-casamento-ao-ar-livre.webp
+image_alt: Lounge externo com sofás creme, poltronas de fibra e gambiarras sob árvores tropicais em casamento ao pôr do sol no Rio.
 tags: lounge, casamento ao ar livre, mobília para eventos, decoração
 ---
 

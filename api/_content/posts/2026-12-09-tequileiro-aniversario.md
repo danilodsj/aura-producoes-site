@@ -4,8 +4,8 @@ description: Ideias para usar o tequileiro em festas de aniversário de 30, 40 e
 slug: tequileiro-festa-de-aniversario
 date: 2026-12-09
 service: pequeno-tequileiro
-image: /img/tequileiro.webp
-image_alt: Tequileiro de sombrero servindo tequila a convidado sorridente
+image: /img/blog/tequileiro-festa-de-aniversario.webp
+image_alt: Amigos celebram surpresos a entrada do pequeno tequileiro com bandeja de doses e limões em aniversário noturno em terraço.
 tags: tequileiro, aniversário, 30 anos, 40 anos, festa
 ---
 

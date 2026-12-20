@@ -4,8 +4,8 @@ description: Descubra como funciona a mochila de chopp para eventos no RJ, como 
 slug: mochila-de-chopp-para-eventos
 date: 2026-12-20
 service: chopeira-movel
-image: /img/chopeira.webp
-image_alt: Promoter com mochila térmica de chopeira móvel servindo chopp gelado na pista de um evento no Rio de Janeiro
+image: /img/blog/mochila-de-chopp-para-eventos.webp
+image_alt: Promoter com mochila térmica preta serve chopp dourado gelado com colarinho cremoso para convidada na pista de dança.
 tags: mochila de chopp, chopeira móvel, chopp para eventos, eventos rj, ativação de marca
 draft: false
 ---

@@ -4,8 +4,8 @@ description: Como gravar um podcast em bodas de prata, bodas de ouro e aniversá
 slug: podcast-bodas-aniversario-dos-pais
 date: 2026-12-10
 service: podcast-para-eventos
-image: /img/podcast.webp
-image_alt: Casal com fones de ouvido conversando ao microfone em festa
+image: /img/blog/podcast-bodas-aniversario-dos-pais.webp
+image_alt: Casal maduro de mãos dadas ri emocionado com fones e microfones gravando homenagem em mesa de podcast nas bodas em família.
 tags: podcast, bodas, aniversário, homenagem, família
 ---
 
