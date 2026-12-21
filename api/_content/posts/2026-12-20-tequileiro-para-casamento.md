@@ -4,7 +4,7 @@ description: Veja como funciona o tequileiro para casamento no RJ, qual o melhor
 slug: tequileiro-para-casamento
 date: 2026-12-20
 service: pequeno-tequileiro
-image: /img/blog/tequileiro-para-casamento.webp
+image: /img/blog/tequileiro-para-casamento.webp?v=2
 image_alt: Pequeno tequileiro em traje charro bordado segura garrafa e serve dose de tequila na pista de casamento enquanto noiva e convidados aplaudem.
 tags: tequileiro para casamento, pequeno tequileiro, animação de pista, casamento rj, atrações de casamento
 draft: false
