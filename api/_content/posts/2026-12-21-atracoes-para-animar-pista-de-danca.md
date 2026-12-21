@@ -4,8 +4,8 @@ description: Veja como planejar atrações para animar a pista de dança em casa
 slug: atracoes-para-animar-pista-de-danca
 date: 2026-12-21
 service: pequeno-tequileiro
-image: /img/tequileiro.webp
-image_alt: Pequeno Tequileiro caracterizado animando convidados na pista de dança em festa no Rio de Janeiro
+image: /img/blog/atracoes-para-animar-pista-de-danca.webp
+image_alt: Pequeno tequileiro caracterizado com bandeja de doses e limões brinda com convidados sorrindo na pista de dança iluminada com DJ ao fundo.
 tags: atrações para pista de dança, animar pista de dança, tequileiro para festa, atrações casamento rj, animação de festa
 draft: false
 ---

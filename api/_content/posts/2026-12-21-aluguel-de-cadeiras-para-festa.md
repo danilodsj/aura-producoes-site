@@ -4,8 +4,8 @@ description: Compare Tiffany, Tiffany Cristal, Dior, Eiffel e Jacobsen por estil
 slug: aluguel-de-cadeiras-para-festa
 date: 2026-12-21
 service: mobilia-para-eventos
-image: /img/mobilia.webp
-image_alt: Salão de festa montado com cadeiras elegantes e mesas organizadas para evento no Rio de Janeiro
+image: /img/blog/aluguel-de-cadeiras-para-festa.webp
+image_alt: Salão de festa no Rio de Janeiro com cadeiras Tiffany Cristal e Tiffany douradas alinhadas em mesas com flores e luz natural.
 tags: aluguel de cadeiras para festa, cadeira tiffany, cadeira dior, mobília para eventos rj, locação de cadeiras
 draft: false
 ---

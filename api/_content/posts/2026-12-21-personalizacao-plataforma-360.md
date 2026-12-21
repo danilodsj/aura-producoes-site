@@ -4,8 +4,8 @@ description: Saiba como escolher moldura, monograma, logo e trilha sonora na per
 slug: personalizacao-plataforma-360
 date: 2026-12-21
 service: plataforma-360
-image: /img/plataforma-360.webp
-image_alt: Convidados gravando vídeo em câmera lenta na plataforma 360 iluminada em festa no Rio de Janeiro
+image: /img/blog/personalizacao-plataforma-360.webp
+image_alt: Três convidados sorrindo e dançando sobre plataforma 360 iluminada com braço giratório, ring light e celular em festa noturna no RJ.
 tags: personalização plataforma 360, moldura plataforma 360, overlay vídeo 360, plataforma 360 rj, vídeo 360 eventos
 draft: false
 ---

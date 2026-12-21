@@ -4,8 +4,8 @@ description: Entenda como escolher o ponto ideal, cuidar da acústica, organizar
 slug: como-montar-podcast-no-evento
 date: 2026-12-21
 service: podcast-para-eventos
-image: /img/podcast.webp
-image_alt: Estúdio de podcast montado com microfones, câmeras e cenário iluminado para gravação em evento no Rio de Janeiro
+image: /img/blog/como-montar-podcast-no-evento.webp
+image_alt: Estúdio de podcast montado em festa no RJ com microfones articulados, câmera, iluminação quente e dois convidados rindo com fones.
 tags: estúdio de podcast em eventos, podcast para eventos, como montar podcast no evento, podcast casamento rj, podcast corporativo
 draft: false
 ---

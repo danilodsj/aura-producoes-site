@@ -4,8 +4,8 @@ description: Veja como usar chopeira móvel com promoter em confraternizações,
 slug: chopeira-movel-para-evento-corporativo
 date: 2026-12-21
 service: chopeira-movel
-image: /img/chopeira.webp
-image_alt: Promoter com chopeira móvel em mochila térmica servindo chopp gelado em evento corporativo no Rio de Janeiro
+image: /img/blog/chopeira-movel-para-evento-corporativo.webp
+image_alt: Promoter com mochila térmica de chopeira móvel serve chopp gelado com colarinho em happy hour corporativo ao ar livre no Rio de Janeiro.
 tags: chopeira móvel evento corporativo, chopp confraternização empresa, happy hour corporativo rj, chopeira portátil eventos, mochila de chopp rj
 draft: false
 ---

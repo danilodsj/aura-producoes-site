@@ -4,8 +4,8 @@ description: Saiba o que avaliar no portfólio, nos equipamentos, no briefing e 
 slug: como-contratar-story-maker-para-eventos
 date: 2026-12-21
 service: story-maker
-image: /img/story-maker.webp
-image_alt: Profissional de story maker registrando bastidores de festa com smartphone e estabilizador no Rio de Janeiro
+image: /img/blog/como-contratar-story-maker-para-eventos.webp
+image_alt: Story maker de preto grava na vertical com smartphone em gimbal o brinde de convidados sorrindo sob luzes quentes em festa no RJ.
 tags: como contratar story maker, story maker para eventos, story maker rj, cobertura em tempo real, bastidores de eventos
 draft: false
 ---
