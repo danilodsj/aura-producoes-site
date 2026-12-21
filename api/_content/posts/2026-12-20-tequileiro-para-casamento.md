@@ -5,7 +5,7 @@ slug: tequileiro-para-casamento
 date: 2026-12-20
 service: pequeno-tequileiro
 image: /img/blog/tequileiro-para-casamento.webp
-image_alt: Pequeno tequileiro em traje charro bordado serve dose de tequila na pista de casamento enquanto noivos e convidados aplaudem.
+image_alt: Pequeno tequileiro em traje charro bordado segura garrafa e serve dose de tequila na pista de casamento enquanto noiva e convidados aplaudem.
 tags: tequileiro para casamento, pequeno tequileiro, animação de pista, casamento rj, atrações de casamento
 draft: false
 ---
