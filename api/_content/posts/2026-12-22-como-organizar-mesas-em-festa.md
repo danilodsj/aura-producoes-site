@@ -4,8 +4,8 @@ description: Aprenda como organizar mesas em festa sem gargalos: planta do salã
 slug: como-organizar-mesas-em-festa
 date: 2026-12-22
 service: mobilia-para-eventos
-image: /img/blog/como-organizar-mesas-em-festa.webp
-image_alt: Salão de festas no RJ ao entardecer com mesas redondas e cadeiras Tiffany, bistrôs junto à pista de dança e sofá lounge na lateral.
+image: /img/blog/como-organizar-mesas-em-festa.webp?v=2
+image_alt: "Salão de festas no RJ montado com mesas redondas e cadeiras Tiffany Cristal, bistrôs de madeira no centro e sofás lounge nas laterais."
 tags: organização de mesas, layout de festa, aluguel de móveis, eventos rj
 draft: false
 ---

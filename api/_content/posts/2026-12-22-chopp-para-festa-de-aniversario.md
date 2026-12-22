@@ -4,8 +4,8 @@ description: Planeje chopp para festa de aniversário no RJ sem filas: quando es
 slug: chopp-para-festa-de-aniversario
 date: 2026-12-22
 service: chopeira-movel
-image: /img/blog/chopp-para-festa-de-aniversario.webp
-image_alt: Promoter com mochila térmica de chopeira móvel servindo chopp gelado com colarinho em aniversário ao pôr do sol em cobertura no RJ.
+image: /img/blog/chopp-para-festa-de-aniversario.webp?v=2
+image_alt: "Promoter com mochila de chopeira móvel servindo chopp gelado com colarinho para convidado em festa de aniversário no terraço no RJ."
 tags: chopp aniversário, chopeira móvel, festa de aniversário, eventos rj
 draft: false
 ---

@@ -4,8 +4,8 @@ description: Entenda como funciona o story maker para formatura no RJ: roteiro d
 slug: story-maker-para-formatura
 date: 2026-12-22
 service: story-maker
-image: /img/blog/story-maker-para-formatura.webp
-image_alt: Profissional story maker de preto grava na vertical com smartphone no gimbal a entrada de formandos em traje de gala no baile no RJ.
+image: /img/blog/story-maker-para-formatura.webp?v=2
+image_alt: "Profissional story maker de preto grava na vertical com smartphone no gimbal a entrada de formandos em traje de gala no baile no RJ."
 tags: story maker, formatura, cobertura em tempo real, eventos rj
 draft: false
 ---

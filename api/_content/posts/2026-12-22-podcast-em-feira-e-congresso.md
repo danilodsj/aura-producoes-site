@@ -4,8 +4,8 @@ description: Saiba como montar podcast em feira e congresso no RJ: atração de 
 slug: podcast-em-feira-e-congresso
 date: 2026-12-22
 service: podcast-para-eventos
-image: /img/blog/podcast-em-feira-e-congresso.webp
-image_alt: Estúdio de podcast em estande de feira com dois profissionais de fones e microfones articulados, câmera, LEDs e visitantes ao fundo.
+image: /img/blog/podcast-em-feira-e-congresso.webp?v=2
+image_alt: "Estúdio de podcast em estande aberto de feira com dois profissionais de fones e microfones articulados, câmera, LED e visitantes no corredor."
 tags: podcast em feira, estande de congresso, ativação de marca, eventos rj
 draft: false
 ---

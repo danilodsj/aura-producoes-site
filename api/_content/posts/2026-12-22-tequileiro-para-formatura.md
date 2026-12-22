@@ -4,8 +4,8 @@ description: Veja como planejar tequileiro para formatura no RJ: melhor momento 
 slug: tequileiro-para-formatura
 date: 2026-12-22
 service: pequeno-tequileiro
-image: /img/blog/tequileiro-para-formatura.webp
-image_alt: Pequeno Tequileiro caracterizado servindo dose de tequila no copo de formanda cercado por jovens em traje de gala na pista de baile no RJ.
+image: /img/blog/tequileiro-para-formatura.webp?v=2
+image_alt: "Pequeno Tequileiro caracterizado servindo dose de tequila no copo de formanda cercado por jovens em traje de gala na pista de baile no RJ."
 tags: tequileiro para formatura, animação de pista, baile de formatura, eventos rj
 draft: false
 ---

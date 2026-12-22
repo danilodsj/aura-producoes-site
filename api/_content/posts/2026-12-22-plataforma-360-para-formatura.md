@@ -4,8 +4,8 @@ description: Saiba como levar plataforma 360 para formatura no RJ: fluxo de fila
 slug: plataforma-360-para-formatura
 date: 2026-12-22
 service: plataforma-360
-image: /img/blog/plataforma-360-para-formatura.webp
-image_alt: Três formandos em trajes de gala comemorando com canudo sobre plataforma 360 iluminada com ring light e operador ao lado em baile no RJ.
+image: /img/blog/plataforma-360-para-formatura.webp?v=2
+image_alt: "Três formandos em trajes de gala comemorando com canudo sobre plataforma 360 iluminada com ring light e operador ao lado em baile no RJ."
 tags: plataforma 360, formatura, baile de formatura, eventos rj
 draft: false
 ---
