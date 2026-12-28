@@ -1,5 +1,5 @@
 ---
-title: Podcast nas bodas e no aniversário dos pais: homenagem inesquecível
+title: Podcast em bodas e aniversário dos pais: como homenagear
 description: Como gravar um podcast em bodas de prata, bodas de ouro e aniversários dos pais, reunindo histórias da família em uma homenagem emocionante.
 slug: podcast-bodas-aniversario-dos-pais
 date: 2026-12-10
@@ -7,6 +7,7 @@ service: podcast-para-eventos
 image: /img/blog/podcast-bodas-aniversario-dos-pais.webp
 image_alt: Casal maduro de mãos dadas ri emocionado com fones e microfones gravando homenagem em mesa de podcast nas bodas em família.
 tags: podcast, bodas, aniversário, homenagem, família
+draft: false
 ---
 
 Algumas festas existem para celebrar uma história: bodas de prata, bodas de ouro, os 60 ou 70 anos dos pais. Nesses eventos, o **podcast** vira uma homenagem que vai muito além da festa: um registro, na voz da família, de tudo o que foi vivido.

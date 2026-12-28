@@ -1,5 +1,5 @@
 ---
-title: Mobília para casamento: como escolher cadeiras, mesas e lounges
+title: Mobília para casamento: como escolher mesas e cadeiras
 description: Guia para escolher a mobília do casamento: tipos de cadeira (Tiffany, Dior, Eiffel), mesas, bistrôs e lounges, quantidades e como montar o layout.
 slug: mobilia-para-casamento-como-escolher
 date: 2026-11-28
@@ -7,6 +7,7 @@ service: mobilia-para-eventos
 image: /img/mobilia.webp
 image_alt: Lounge com sofás, mesas bistrô e banquetas em um salão de festas
 tags: mobília para eventos, casamento, aluguel de cadeiras, lounge
+draft: false
 ---
 
 A mobília é uma das escolhas que mais transformam o visual de um casamento, e ao mesmo tempo uma das que mais geram dúvida. Qual cadeira combina com o estilo da festa? Quantas mesas alugar? Vale a pena ter lounge? Este guia ajuda a tomar essas decisões com segurança.

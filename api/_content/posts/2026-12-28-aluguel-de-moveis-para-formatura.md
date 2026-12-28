@@ -1,5 +1,5 @@
 ---
-title: Aluguel de móveis para formatura no RJ
+title: Aluguel de móveis para formatura no RJ: guia completo
 description: Guia prático de aluguel de móveis para formatura no RJ: como combinar mesas redondas, cadeiras, bistrôs e sofás lounge sem travar a circulação do salão.
 slug: aluguel-de-moveis-para-formatura
 date: 2026-12-28

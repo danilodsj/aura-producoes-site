@@ -1,5 +1,5 @@
 ---
-title: Plataforma 360 em casamento: como funciona e por que vale a pena
+title: Plataforma 360 em casamento: como funciona e dicas no RJ
 description: Entenda como funciona a plataforma 360 em casamentos e festas de 15 anos, onde posicionar, quanto tempo deixar e como garantir vídeos incríveis.
 slug: plataforma-360-casamento-como-funciona
 date: 2026-11-28
@@ -7,6 +7,7 @@ service: plataforma-360
 image: /img/plataforma-360.webp
 image_alt: Jovens dançando na plataforma 360 iluminada durante uma festa
 tags: plataforma 360, casamento, 15 anos, vídeo 360
+draft: false
 ---
 
 Se tem uma atração que se tornou presença quase obrigatória nas festas dos últimos anos, é a **plataforma 360**. Ela aparece em casamentos, festas de 15 anos, formaturas e eventos corporativos, e quase sempre forma fila. Neste artigo, você entende como ela funciona, por que faz tanto sucesso e o que observar para que ela renda os melhores vídeos da noite.
